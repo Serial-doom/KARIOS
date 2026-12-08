@@ -1,0 +1,10 @@
+# KARIOS CBT - setup notes
+
+1. Install Java 17 or later.
+2. Put the SQLite JDBC JAR in `lib/`.
+3. Run `run.bat` on Windows.
+4. Open `http://localhost:8080` in a browser.
+
+No database setup is required: the application creates `data/karios.db` automatically.
+
+For a flash drive, copy the entire `KARIOS` folder. Java must be installed on the target computer.

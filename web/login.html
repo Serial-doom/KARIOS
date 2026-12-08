@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KARIOS CBT - Login</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <main class="auth-shell">
+    <section class="brand-panel">
+      <span class="brand-mark">K</span>
+      <h1>KARIOS</h1>
+      <p>Computer-Based Examination System</p>
+    </section>
+    <section class="auth-card">
+      <h2>Sign in</h2>
+      <form id="login-form">
+        <label>Username<input id="username" autocomplete="username" required></label>
+        <label>Password<input id="password" type="password" autocomplete="current-password" required></label>
+        <p id="error" class="error" role="alert"></p>
+        <button type="submit">Continue</button>
+      </form>
+      <p class="switch">No account? <a href="register.html">Register</a></p>
+    </section>
+  </main>
+  <script src="../js/app.js"></script>
+</body>
+</html>
